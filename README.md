@@ -3,6 +3,7 @@ An end-to-end profitability analysis for a global logistics provider, covering 1
 
 **Live Dashboard:** [Add your Streamlit Cloud link here once deployed]
 
+*Raw dataset (180,519 rows, ~60MB) is hosted externally due to GitHub file size limits — see the data source link in `app.py` or one below google drive link.*
 Raw Datadet of APL Logistics : https://drive.google.com/file/d/1kgp-0YgmLzTKJNoKnfoAyEMU3e7IiTI5/view?usp=sharing
 
 Excel Analysis:
@@ -45,15 +46,18 @@ Each phase was built and independently verified in **both Excel (pivot tables) a
 Python (Pandas) · Excel (PivotTables) · Streamlit Community Cloud
 
 ## Repository Structure
+
 ├── app.py                          # Streamlit dashboard
+
 ├── requirements.txt                # Python dependencies
+
 ├── APL_Analysis.ipynb              # Full Python EDA notebook (Phases 1-6)
+
 ├── APL_Logistics_Analysis.xlsx     # Excel EDA workbook (PivotTable-equivalent summaries)
+
 └── README.md
 ```
-*Raw dataset (180,519 rows, ~60MB) is hosted externally due to GitHub file size limits — see the data source link in `app.py`.*
----
-** Dashboard Features**
+**Dashboard Features**
 - **Revenue & Profit Overview** — company-wide KPIs and delivery-status breakdown
 - **Category & Product Profitability** — searchable/filterable profitability table
 - **Customer Value Dashboard** — top/bottom customers by profit contribution
